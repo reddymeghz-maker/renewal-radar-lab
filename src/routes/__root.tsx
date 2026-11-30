@@ -75,17 +75,15 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    // Replace these placeholders with the app's name and description when first building the app.
-    // Each content route, / included, must still set its own head(). Never add og:image or
-    // twitter:image here: every page without its own would inherit the root's preview image.
+    // Shared fallback only; the home page defines its own application-specific metadata.
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Subscription Churn & Engagement Investigation" },
+      { name: "description", content: "Interactive subscription analytics workspace for data quality, engagement, renewal, cohort retention, and transparent risk review." },
+      { name: "author", content: "Subscription Churn Analytics" },
+      { property: "og:title", content: "Subscription Churn & Engagement Investigation" },
+      { property: "og:description", content: "Explore reconciled customer-period data, renewal cohorts, engagement patterns, and transparent review groups." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
